@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kz store/tvcinehd | IPTV Premium</title>
+    <style>
+        :root {
+            --primary-color: #ff9900;
+            --dark-bg: #121212;
+            --card-bg: #1e1e1e;
+            --text-color: #ffffff;
+            --text-muted: #aaaaaa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: rgba(18, 18, 18, 0.95);
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #292929;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #ffffff;
+        }
+
+        .btn-whatsapp {
+            background-color: #25d366;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1ebd58;
+            transform: translateY(-2px);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 800px;
+            margin: 0 auto 30px auto;
+        }
+
+        .content-section {
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 10px;
+            margin-bottom: 50px;
+            border: 1px solid #292929;
+        }
+
+        .content-section h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+
+        .features-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .features-list li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        }
+
+        .features-list li::before {
+            content: "✓";
+            color: var(--primary-color);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* Seção de Preços / Planos */
+        .plans-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #ffffff;
+        }
+
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .plan-card {
+            background-color: var(--card-bg);
+            border: 1px solid #292929;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .plan-card.featured {
+            border-color: var(--primary-color);
+            transform: scale(1.03);
+        }
+
+        .plan-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .plan-price {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .plan-price span {
+            font-size: 1rem;
+            color: var(--text-muted);
+        }
+
+        .btn-plan {
+            display: block;
+            background-color: var(--primary-color);
+            color: #000000;
+            font-weight: bold;
+            padding: 12px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn-plan:hover {
+            background-color: #e08700;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-muted);
+            border-top: 1px solid #292929;
+            margin-top: 50px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            .plan-card.featured {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">KZ STORE/<span>TVCINEHD</span></div>
+        <a href="https://wa.me/5543999273684" target="_blank" class="btn-whatsapp">Fale Conosco no WhatsApp</a>
+    </header>
+
+    <div class="container">
+        
+        <section class="hero">
+            <h1>Quem Somos na kz store/tvcinehd</h1>
+            <p>Nossa proposta é direta — oferecer IPTV premium com foco em estabilidade, suporte humanizado e evolução contínua da experiência.</p>
+        </section>
+
+        <section class="content-section">
+            <h2>História e propósito</h2>
+            <p>Ao longo dos anos, acompanhamos a transformação do consumo de TV linear para modelos híbridos, com IPTV ao vivo convivendo com bibliotecas VOD e catch-up. Na <strong>kz store/tvcinehd</strong>, operamos com mentalidade de produto: monitoramos disponibilidade, reduzimos atrito na configuração e tratamos cada atendimento como chance de melhorar nossa entrega.</p>
+            <p style="margin-top: 15px;">Prezamos por uma comunicação clara e conduta responsável, inclusive ao explicar limites e requisitos técnicos para que você entenda exatamente o que contrata e de quem recebe o melhor suporte do mercado.</p>
+        </section>
+
+        <section class="content-section">
+            <h2>Diferenciais competitivos</h2>
+            <ul class="features-list">
+                <li>Suporte com foco em configuração real (Smart TV, Android, iOS, PC, TV Box).</li>
+                <li>Orientação honesta de banda para HD, Full HD e conteúdos em 4K.</li>
+                <li>Processos pensados para reduzir travamentos e falhas de autenticação.</li>
+                <li>Conteúdo educativo e transparente para dar mais autonomia ao usuário.</li>
+            </ul>
+        </section>
+
+        <h2 class="plans-title">Escolha o seu Plano</h2>
+        <div class="plans-grid">
+            
+            <div class="plan-card">
+                <div>
+                    <h3>Plano Mensal</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px;">Acesso completo por 30 dias</p>
+                    <div class="plan-price">R$ 25<span>/mês</span></div>
+                </div>
+                <a href="https://wa.me/5543999273684?text=Olá,%20gostaria%20de%20assinar%20o%20Plano%20Mensal" target="_blank" class="btn-plan">Assinar Agora</a>
+            </div>
+
+            <div class="plan-card featured">
+                <div>
+                    <span style="background: var(--primary-color); color: black; padding: 2px 10px; font-size: 0.8rem; font-weight: bold; border-radius: 20px; text-transform: uppercase;">Mais Popular</span>
+                    <h3 style="margin-top: 10px;">Plano Semestral</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px;">Acesso completo por 6 meses</p>
+                    <div class="plan-price">R$ 80<span>/semestral</span></div>
+                </div>
+                <a href="https://wa.me/5543999273684?text=Olá,%20gostaria%20de%20assinar%20o%20Plano%20Semestral" target="_blank" class="btn-plan">Assinar Agora</a>
+            </div>
+
+            <div class="plan-card">
+                <div>
+                    <h3>Plano Anual</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px;">Melhor custo-benefício por 1 ano</p>
+                    <div class="plan-price">R$ 120<span>/anual</span></div>
+                </div>
+                <a href="https://wa.me/5543999273684?text=Olá,%20gostaria%20de%20assinar%20o%20Plano%20Anual" target="_blank" class="btn-plan">Assinar Agora</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 kz store/tvcinehd. Todos os direitos reservados.</p>
+        <p style="font-size: 0.8rem; margin-top: 10px; color: #666;">Atuamos com foco contínuo em suporte, estabilidade e qualidade percebida.</p>
+    </footer>
+
+</body>
+</html>
